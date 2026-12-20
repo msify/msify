@@ -1,6 +1,6 @@
-![MSIFY Studios](https://raw.githubusercontent.com/msify/msify/main/banner.png)
+[![MSIFY Studios · Open the banner artwork in Drift](https://raw.githubusercontent.com/msify/msify/main/banner.png)](https://msify.github.io/drift/#seed=428&flow=68&density=58&palette=Aurora&format=wide)
 
-**MSIFY Studios** is an independent UK studio. We build browser tools for people who work with graphics and motion. Both tools run locally and work offline after download.
+**MSIFY Studios** is an independent UK studio. We make small tools for designers and developers. Both run in your browser and work offline after download.
 
 <table>
 <tr>
@@ -19,4 +19,4 @@
 </tr>
 </table>
 
-The banner above started in **Drift**. Try seed `428` with the Aurora palette, wave height `68` and `58` threads.
+**Make the banner your own.** [Open the original artwork in Drift](https://msify.github.io/drift/#seed=428&flow=68&density=58&palette=Aurora&format=wide), choose a palette and export a wallpaper. We used seed `428`, Aurora, wave height `68` and `58` threads.
