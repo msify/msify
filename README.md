@@ -1,6 +1,6 @@
 [![MSIFY Studios · Open the banner artwork in Drift](https://raw.githubusercontent.com/msify/msify/main/banner.png)](https://msify.github.io/drift/#seed=428&flow=68&density=58&palette=Aurora&format=wide)
 
-**MSIFY Studios** is an independent UK studio. We make small tools for designers and developers. Both run in your browser and work offline after download.
+**MSIFY Studios** is an independent UK studio. We make small games, tools for designers and developers. Both run in your browser and work offline after download.
 
 <table>
 <tr>
